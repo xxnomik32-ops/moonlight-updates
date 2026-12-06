@@ -39,7 +39,7 @@
   "winterBlur": 4,
   "winterBlurReach": 0.5,
   "winterDarken": 0,
-  "winterFireGlow": 1,
+  "winterFireGlow": 1.1,
   "winterLeaves": 0.35,
   "winterPlantGlow": 1,
   "winterPortalColor": "#cfe4ff",
